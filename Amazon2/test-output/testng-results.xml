@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="9" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-19T01:55:46 IST" name="Default suite" finished-at="2025-11-19T01:58:29 IST" duration-ms="162522">
+    <groups>
+    </groups>
+    <test started-at="2025-11-19T01:55:46 IST" name="Default test" finished-at="2025-11-19T01:58:29 IST" duration-ms="162522">
+      <class name="Testcase.Testcases">
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:55:46 IST" name="LaunchBrowser" finished-at="2025-11-19T01:55:54 IST" duration-ms="7562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="ValidateLogoPresent()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:55:54 IST" name="ValidateLogoPresent" finished-at="2025-11-19T01:55:54 IST" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateLogoPresent -->
+        <test-method is-config="true" signature="TeardownBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:55:54 IST" name="TeardownBrowser" finished-at="2025-11-19T01:55:54 IST" duration-ms="377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TeardownBrowser -->
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:55:54 IST" name="LaunchBrowser" finished-at="2025-11-19T01:55:59 IST" duration-ms="4284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="VerifyMxPlayerLinkText()[pri:1, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:55:59 IST" name="VerifyMxPlayerLinkText" finished-at="2025-11-19T01:56:04 IST" duration-ms="5230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyMxPlayerLinkText -->
+        <test-method is-config="true" signature="TeardownBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:04 IST" name="TeardownBrowser" finished-at="2025-11-19T01:56:04 IST" duration-ms="321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TeardownBrowser -->
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:04 IST" name="LaunchBrowser" finished-at="2025-11-19T01:56:06 IST" duration-ms="2001" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="VerifyBestSellerLinkText()[pri:2, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:06 IST" name="VerifyBestSellerLinkText" finished-at="2025-11-19T01:56:16 IST" duration-ms="10120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyBestSellerLinkText -->
+        <test-method is-config="true" signature="TeardownBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:16 IST" name="TeardownBrowser" finished-at="2025-11-19T01:56:17 IST" duration-ms="347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TeardownBrowser -->
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:17 IST" name="LaunchBrowser" finished-at="2025-11-19T01:56:19 IST" duration-ms="2535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="_VerifyMobileLinkText()[pri:3, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:19 IST" name="_VerifyMobileLinkText" finished-at="2025-11-19T01:56:35 IST" duration-ms="15849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- _VerifyMobileLinkText -->
+        <test-method is-config="true" signature="TeardownBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:35 IST" name="TeardownBrowser" finished-at="2025-11-19T01:56:35 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TeardownBrowser -->
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:35 IST" name="LaunchBrowser" finished-at="2025-11-19T01:56:41 IST" duration-ms="5596" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="VerifyElectronicLinkText()[pri:4, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:41 IST" name="VerifyElectronicLinkText" finished-at="2025-11-19T01:56:44 IST" duration-ms="3604" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyElectronicLinkText -->
+        <test-method is-config="true" signature="TeardownBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:44 IST" name="TeardownBrowser" finished-at="2025-11-19T01:56:45 IST" duration-ms="349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TeardownBrowser -->
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:45 IST" name="LaunchBrowser" finished-at="2025-11-19T01:56:48 IST" duration-ms="3100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="VerifyAmazonPayLinkText()[pri:5, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:48 IST" name="VerifyAmazonPayLinkText" finished-at="2025-11-19T01:56:58 IST" duration-ms="10201" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"link text","selector":"Amazon Pay"}
+  (Session info: chrome=142.0.7444.163)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.36.0', revision: '6d115cfd87'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e9cc30853ed2f3b19930eab9f258f47d, findElement {using=link text, value=Amazon Pay}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.163, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58666}, goog:processID: 19128, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58666/devtoo..., se:cdpVersion: 142.0.7444.163, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e9cc30853ed2f3b19930eab9f258f47d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"link text","selector":"Amazon Pay"}
+  (Session info: chrome=142.0.7444.163)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.36.0', revision: '6d115cfd87'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e9cc30853ed2f3b19930eab9f258f47d, findElement {using=link text, value=Amazon Pay}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.163, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58666}, goog:processID: 19128, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58666/devtoo..., se:cdpVersion: 142.0.7444.163, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e9cc30853ed2f3b19930eab9f258f47d
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy15.click(Unknown Source)
+at Pages.Homepage.Verifyamazonpay(Homepage.java:151)
+at Testcase.Testcases.VerifyAmazonPayLinkText(Testcases.java:75)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyAmazonPayLinkText -->
+        <test-method is-config="true" signature="TeardownBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:58 IST" name="TeardownBrowser" finished-at="2025-11-19T01:56:58 IST" duration-ms="312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TeardownBrowser -->
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:56:58 IST" name="LaunchBrowser" finished-at="2025-11-19T01:57:04 IST" duration-ms="5109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="TC_005_VerifyHindiLanguageDropdown()[pri:6, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:57:04 IST" name="TC_005_VerifyHindiLanguageDropdown" finished-at="2025-11-19T01:57:08 IST" duration-ms="4065" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_005_VerifyHindiLanguageDropdown -->
+        <test-method is-config="true" signature="TeardownBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:57:08 IST" name="TeardownBrowser" finished-at="2025-11-19T01:57:08 IST" duration-ms="284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TeardownBrowser -->
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:57:08 IST" name="LaunchBrowser" finished-at="2025-11-19T01:57:15 IST" duration-ms="7209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="verifySearchBoxFiledAndSerchIcon(java.lang.String,java.lang.String,java.lang.String)[pri:7, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:57:15 IST" name="verifySearchBoxFiledAndSerchIcon" data-provider="akash" finished-at="2025-11-19T01:57:35 IST" duration-ms="19377" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[shoes]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8279556060]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[akashkumar234@]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchBoxFiledAndSerchIcon -->
+        <test-method is-config="true" signature="TeardownBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:57:35 IST" name="TeardownBrowser" finished-at="2025-11-19T01:57:35 IST" duration-ms="360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TeardownBrowser -->
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:57:35 IST" name="LaunchBrowser" finished-at="2025-11-19T01:57:38 IST" duration-ms="3440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="verifySearchBoxFiledAndSerchIcon(java.lang.String,java.lang.String,java.lang.String)[pri:7, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:57:38 IST" name="verifySearchBoxFiledAndSerchIcon" data-provider="akash" finished-at="2025-11-19T01:58:00 IST" duration-ms="21579" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[watch]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8279556060]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[akashkumar234@]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchBoxFiledAndSerchIcon -->
+        <test-method is-config="true" signature="TeardownBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:58:00 IST" name="TeardownBrowser" finished-at="2025-11-19T01:58:00 IST" duration-ms="383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TeardownBrowser -->
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:58:00 IST" name="LaunchBrowser" finished-at="2025-11-19T01:58:06 IST" duration-ms="5620" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="verifySearchBoxFiledAndSerchIcon(java.lang.String,java.lang.String,java.lang.String)[pri:7, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:58:06 IST" name="verifySearchBoxFiledAndSerchIcon" data-provider="akash" finished-at="2025-11-19T01:58:28 IST" duration-ms="22269" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[books]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8279556060]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[akashkumar234@]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchBoxFiledAndSerchIcon -->
+        <test-method is-config="true" signature="TeardownBrowser()[pri:0, instance:Testcase.Testcases@5c669da8]" started-at="2025-11-19T01:58:28 IST" name="TeardownBrowser" finished-at="2025-11-19T01:58:29 IST" duration-ms="327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TeardownBrowser -->
+      </class> <!-- Testcase.Testcases -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
